@@ -1,1 +1,1 @@
-# Image_detection
+# image classification using CNN
